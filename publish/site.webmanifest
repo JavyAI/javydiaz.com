@@ -1,28 +1,22 @@
 {
   "name": "Javier Diaz",
   "short_name": "Javy",
-  "description": "Founder, SOPITA.GG & BingoBango.ai. Vice President, Global Supply Chain, Cra-Z-Art.",
+  "description": "Founder, Bingo Bango L.L.C. Building brands that outlast me.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#fdf3e3",
   "theme_color": "#111111",
   "icons": [
     {
-      "src": "/icon-192.png",
+      "src": "/jm/jm-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/jm/jm-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icon-1024.png",
-      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     }
